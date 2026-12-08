@@ -1,0 +1,47 @@
+{
+  "name": "@besmartandpro/mypassport.network-express",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "pnpm build && node --test test/*.test.mjs",
+    "prepack": "pnpm build",
+    "check": "pnpm test"
+  },
+  "dependencies": {
+    "@besmartandpro/mypassport.network-client": "^0.1.0",
+    "cookie": "^1.0"
+  },
+  "peerDependencies": {
+    "express": "^5.0"
+  },
+  "packageManager": "pnpm@10.34.7",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeSmartAnd-Pro/mypassport.network-express.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "devDependencies": {
+    "typescript": "^5.9",
+    "@types/node": "^22",
+    "@types/express": "^5.0",
+    "express": "^5.0"
+  }
+}
